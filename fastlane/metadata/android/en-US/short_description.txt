@@ -1,0 +1,1 @@
+Offline scientific calculator with graphs, equations, matrices and vectors

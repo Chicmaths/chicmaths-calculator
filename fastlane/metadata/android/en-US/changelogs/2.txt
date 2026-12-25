@@ -1,0 +1,5 @@
+First release on F-Droid (version 1.1)
+• Runs fully offline from files inside the app, with no internet permission
+• ChicMaths name, logo and app icon
+• Navy body, light-blue screen and colour-coded keys
+• Clear key names: 2nd, ABC, MENU, SETTINGS, MORE, PROB, EVAL and FIND x

@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'io.github.chicmaths.calculator'
+    // Local test builds can override these with -PlocalCompileSdk / -PlocalBuildTools.
+    compileSdk((project.findProperty('localCompileSdk') ?: '35') as int)
+    if (project.hasProperty('localBuildTools')) {
+        buildToolsVersion project.property('localBuildTools')
+    }
+
+    defaultConfig {
+        applicationId 'io.github.chicmaths.calculator'
+        minSdk 24
+        targetSdk((project.findProperty('localCompileSdk') ?: '35') as int)
+        versionCode 2
+        versionName '1.1'
+    }
+
+    // The calculator itself is the web app in ../web (one source for web, desktop and Android).
+    sourceSets {
+        main {
+            assets.srcDirs = ['../web']
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    // F-Droid: keep the APK free of Google's encrypted dependency metadata block.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+    }
+}

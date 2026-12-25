@@ -1,0 +1,45 @@
+ChicMaths is a free scientific calculator for students and teachers. It works offline, needs no account and collects none of your data. The app has no internet permission at all.
+
+Type maths the way it appears in your textbook. Natural display shows fractions, roots, integrals, derivatives, sums and logs to any base as fill-in templates, and you can switch to line display any time.
+
+<b>Calculation modes</b>
+<ul>
+<li>COMP: everyday calculations, powers, roots, logs, trigonometry and hyperbolic functions, nPr and nCr, polar and rectangular conversion, rounding and random numbers</li>
+<li>CMPLX: complex numbers in a+bi or r∠θ form, with argument, conjugate, real and imaginary parts</li>
+<li>STAT: one-variable statistics and seven regression types (linear, quadratic, logarithmic, exponential, A·B^X, power and inverse), with sums, mean, standard deviation, min and max, and estimated values</li>
+<li>BASE-N: decimal, hexadecimal, binary and octal, with logic operations (and, or, xor, xnor, Not, Neg)</li>
+<li>EQN: simultaneous equations in 2 or 3 unknowns, quadratic and cubic equations</li>
+<li>MATRIX: up to three matrices with determinant, transpose, identity and matrix arithmetic</li>
+<li>VECTOR: 2D and 3D vectors with dot product, cross product, angle between vectors, unit vector and magnitude</li>
+<li>TABLE: a table of values for f(X) with your own start, end and step</li>
+</ul>
+
+<b>Calculus</b>
+<ul>
+<li>Definite integrals, derivatives at a point and sums (Σ), written in natural form</li>
+<li>EVAL and FIND x: evaluate an expression for any value, or solve an equation for x</li>
+</ul>
+
+<b>Probability</b>
+<ul>
+<li>Normal distribution (PD, CD and inverse normal)</li>
+<li>Binomial and Poisson distributions (PD and CD)</li>
+</ul>
+
+<b>Graphs</b>
+<ul>
+<li>Built-in graphing, no internet needed</li>
+<li>Plot several functions in different colours</li>
+<li>Sliders for the constants a, b, c and d, so you can watch a graph change</li>
+<li>Shows zeros, turning points, y-intercepts and intersection points</li>
+<li>Drag to move around and pinch to zoom</li>
+</ul>
+
+<b>Easy to use</b>
+<ul>
+<li>Clear keys: 2nd, ABC, MENU, SETTINGS, MORE, PROB, EVAL and FIND x</li>
+<li>Degrees, radians and gradians; Fix, Sci and Norm number formats</li>
+<li>Type with a hardware keyboard on a tablet or Chromebook</li>
+</ul>
+
+ChicMaths is not affiliated with any calculator manufacturer.
